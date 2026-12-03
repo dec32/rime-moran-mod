@@ -1,5 +1,22 @@
 patch:
-  app_options:
+  app_options/+:
+    # macOS 按应用 Bundle ID 匹配，终端默认使用英文输入
+    com.apple.Terminal:
+      ascii_mode: true
+    com.googlecode.iterm2:
+      ascii_mode: true
+    com.github.wez.wezterm:
+      ascii_mode: true
+    org.alacritty:
+      ascii_mode: true
+    net.kovidgoyal.kitty:
+      ascii_mode: true
+    com.mitchellh.ghostty:
+      ascii_mode: true
+    org.tabby:
+      ascii_mode: true
+    co.zeit.hyper:
+      ascii_mode: true
   style:
     color_scheme: everforest
     candidate_list_layout: linear

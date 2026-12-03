@@ -78,5 +78,38 @@ patch:
     hilited_candidate_text_color: 0x726A5C
 
   app_options:
-    "zero sievert.exe":
+    # Windows Terminal、传统控制台与 PowerShell
+    windowsterminal.exe:
+      ascii_mode: true
+    conhost.exe:
+      ascii_mode: true
+    openconsole.exe:
+      ascii_mode: true
+    cmd.exe:
+      ascii_mode: true
+    powershell.exe:
+      ascii_mode: true
+    pwsh.exe:
+      ascii_mode: true
+    # 常见第三方终端
+    wezterm-gui.exe:
+      ascii_mode: true
+    alacritty.exe:
+      ascii_mode: true
+    mintty.exe:
+      ascii_mode: true
+    conemu.exe:
+      ascii_mode: true
+    conemu64.exe:
+      ascii_mode: true
+    cmder.exe:
+      ascii_mode: true
+    tabby.exe:
+      ascii_mode: true
+    hyper.exe:
+      ascii_mode: true
+    putty.exe:
+      ascii_mode: true
+    # 游戏
+    "ZERO Sievert.exe":
       passthrough: true
