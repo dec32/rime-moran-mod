@@ -66,7 +66,7 @@ patch:
 
   # 整句模型
   grammar:
-    language: fcitx-zh-hant
+    language: zh-hant-t-essay-bgw
     collocation_max_length: 7
     collocation_min_length: 3
 
