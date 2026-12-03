@@ -7,3 +7,6 @@
 !moran_fixed.flypy.dict.yaml
 !moran_fixed.latex.dict.yaml
 
+# Lua
+!/lua/passthrough.lua
+

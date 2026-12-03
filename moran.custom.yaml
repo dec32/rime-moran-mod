@@ -3,6 +3,9 @@
 # 手動引入此補丁
 
 patch:
+  # 按应用透传：读取 Weasel app_options 中的 passthrough 开关
+  "engine/processors/@before 0": lua_processor@*passthrough
+
   # 簡快碼提示符
   moran/quick_code_indicator: "◉"
   

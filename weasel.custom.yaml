@@ -5,6 +5,9 @@ customization:
   modified_time: "Tue Apr 16 19:20:29 2024"
   rime_version: 1.11.0
 patch:
+  app_options:
+    "zero sievert.exe":
+      passthrough: true
   style/color_scheme: everforest
   style/font_face: "LXGW WenKai GB"
   style/label_font_face: "LXGW WenKai GB"
